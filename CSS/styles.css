@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+header{
+    background-image: url(../images/lenguas.jpg);
+    background-position: center;
+    text-align: center;
+    padding: 150px;
+}
+
+h1{
+    color: white;
+    font-size: 50px;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 20px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a{
+    color: #f7f7f7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #00b4d8;
+}
+
+
+main{
+    padding: 30px;
+    margin: 0;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: #e5e2e2;
+}
+
+#texBox h2 span{
+    color: #00b4d8;
+    font-size: 2em;
+}
+
+section{
+    margin: 50px;
+    padding: 50px;
+    border-radius: 30px;
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: justify;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+
+}
+
+form button{
+    background-color: #00b4d8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+        
+
